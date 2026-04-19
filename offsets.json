@@ -1,0 +1,23 @@
+{
+    "textSegment": "37C904",
+    "hashCalculation": "39F56C",
+    "memoryMaster": "3A564C",
+    "monitor": "4B5F28",
+    "c16": "2328F0",
+    "sub228168": "228168",
+    "patch5026EC": "5026EC",
+    "patch4B3548": "4B3548",
+    "patch3315A0": "3315A0",
+    "patch4690CC": "4690CC",
+    "patch371418": "371418",
+    "patch36A5B8": "36A5B8",
+    "patch387A3C": "387A3C",
+    "patch4D4C94": "4D4C94",
+    "patch232980": "232980",
+    "patch2A1818": "2A1818",
+    "patch29F578": "29F578",
+    "ignis": "C25DF70",
+    "ue4Patch": "5952F70",
+    "ue4Hook1": "5A1F1DC",
+    "ue4Hook2": "6785F48"
+}
